@@ -1,13 +1,13 @@
 {% set name = "viresclient" %}
-{% set version = "0.16.0" %}
+{% set version = "0.17.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/viresclient-{{ version }}.tar.gz
-  sha256: e93d1b3b671e4353f3d008e6e5986dbc19329f809e7d9cd1011893d64e61ffee
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/viresclient-{{ version }}.tar.gz
+  sha256: 488dbb3410873d80bafbbff7827d3d712086e71cb5e99884de2552f59e88850d
 
 build:
   noarch: python
